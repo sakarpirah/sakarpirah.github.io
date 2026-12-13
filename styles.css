@@ -1,0 +1,282 @@
+body{margin:0;background:#101624}
+#hari-motion .contacts [data-tooltip]::after{content:attr(data-tooltip);position:absolute;top:94%;left:50%;transform:translateX(-50%);font-size:12px;font-weight:500;white-space:nowrap;border-radius:5px;padding:3px 9px;background:#273450;color:var(--ink);opacity:0;transition:opacity 150ms;pointer-events:none}
+@container folio (max-width:700px){#hari-motion .contacts [data-tooltip]::after{top:auto;bottom:100%}}
+#hari-motion .contacts [data-tooltip]:is(:hover,:focus-visible)::after{opacity:1}
+body #hari-motion .viewport{height:100vh;height:100dvh}
+
+@font-face{font-family:HariInter;src:url("inter.woff2") format("woff2");font-weight:100 900;font-display:swap}
+/* Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION AND CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ */
+/* The MIT License (MIT)
+
+Copyright (c) 2019-2024 The Bootstrap Authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+ */
+#hari-motion{width:100%;min-width:0}
+#hari-motion .portfolio{
+  --paper:#101624;--ink:#e7edfc;--body:#aab8d0;--muted:#96a5bf;--bright:#b0baff;--line:#2c3850;
+  --side:clamp(34px,6.6cqw,96px);--breathing:min(7cqw,calc(var(--pane,760px) * .087),90px);
+  --speed:210ms;
+  position:relative; isolation:isolate; color-scheme:dark; container:folio / inline-size;
+  width:100%;margin:auto;background:var(--paper);color:var(--body);
+  font:400 16px/1.65 HariInter,Arial,sans-serif;letter-spacing:-.013em;
+  -webkit-font-smoothing:antialiased;text-align:left
+}
+#hari-motion .portfolio *{box-sizing:border-box}
+#hari-motion .portfolio [hidden]{display:none!important}
+#hari-motion .portfolio :is(h1,h2,h3,p,ol,ul,figure,nav){padding:0;margin:0;font:inherit;color:inherit;letter-spacing:inherit}
+#hari-motion .portfolio :is(button,a){font:inherit;letter-spacing:inherit;text-decoration:none;color:var(--ink);transition:color var(--speed),opacity var(--speed);cursor:pointer}
+#hari-motion .portfolio button{border:none;background:none;text-align:left;padding:0;border-radius:0;box-shadow:none}
+#hari-motion .portfolio :is(a,button):is(:hover,:focus-visible){color:var(--bright)}
+#hari-motion .portfolio :focus-visible{outline:2px solid var(--bright);outline-offset:5px}
+#hari-motion .viewport{height:760px;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:#495473 transparent;position:relative;scroll-padding-top:40px}
+#hari-motion .atmosphere{position:absolute;z-index:-1;inset:0;overflow:hidden;pointer-events:none;background:radial-gradient(ellipse at 12% 10%,#1b2544,transparent 60%)}
+#hari-motion .portfolio .spread{max-width:1260px;display:grid;grid-template-columns:39% minmax(0,1fr);gap:7%;margin:auto;padding-inline:var(--side);align-items:start}
+#hari-motion .profile{position:sticky;top:0;display:flex;flex-direction:column;align-items:flex-start;height:var(--pane,760px);padding-block:var(--breathing) 32px}
+#hari-motion .portrait{flex:none;width:min(100%,clamp(188px,22cqw,245px),calc(var(--pane,760px) * .27))}
+#hari-motion .portrait img{display:block;width:100%;height:auto;object-fit:contain;border-radius:9px}
+#hari-motion .portfolio h1{font-weight:720;font-size:clamp(34px,4.15cqw,54px);color:var(--ink);letter-spacing:-.052em;line-height:1.1;margin-top:24px}
+#hari-motion .portfolio .role{margin-top:9px;font-size:clamp(17px,1.7cqw,21px);font-weight:520;color:var(--ink);line-height:1.3;letter-spacing:-.028em;text-wrap:balance}
+#hari-motion .portfolio .intro{font-size:15px;line-height:1.6;margin-top:14px;max-width:32ch;text-wrap:pretty}
+#hari-motion .topbar{display:none}
+#hari-motion .portfolio .sections{margin-block:clamp(18px,2.2cqw,30px) 9px;display:grid;position:relative;gap:0}
+#hari-motion .sections:before,#hari-motion .marker{position:absolute;content:"";width:2px;left:0;background:var(--line);border-radius:4px;top:6px;bottom:6px}
+#hari-motion .marker{background:var(--bright);height:19px;transition:transform 330ms cubic-bezier(.2,.8,.2,1)}
+#hari-motion .portfolio .sections a{display:flex;align-items:center;height:clamp(28px,calc(var(--pane,760px) * .038),38px);padding:0 0 0 18px;font-size:13px;font-weight:530;color:var(--muted);transition:color var(--speed),transform var(--speed)}
+#hari-motion .portfolio .sections a:is([aria-current],:hover,:focus-visible){color:var(--bright);transform:translateX(5px)}
+#hari-motion .portfolio .sections a[aria-current]{font-weight:670}
+#hari-motion .portfolio .menu-toggle{display:none}
+#hari-motion .portfolio .contacts{display:flex;gap:4px;align-items:center;margin:auto 0 0 -10px}
+#hari-motion .elsewhere a{display:inline-flex;align-items:center;min-height:40px}
+#hari-motion .portfolio .contacts :is(a,button){position:relative;display:grid;place-items:center;width:44px;height:44px;color:var(--body);border-radius:6px}
+#hari-motion .portfolio .contacts :is(a,button):is(:hover,:focus-visible){color:var(--bright)}
+#hari-motion .contacts :is(.brand,[data-lucide]){display:block;width:24px;height:24px;transition:transform var(--speed)}
+#hari-motion .contacts .brand{background:currentColor;mask:var(--logo) center/contain no-repeat}
+#hari-motion .contacts .github{--logo:url("github.svg")}
+#hari-motion .contacts .linkedin{--logo:url("linkedin.svg");width:22px;height:22px}
+#hari-motion .contacts :is(a,button):is(:hover,:focus-visible) :is(.brand,[data-lucide]){transform:translateY(-3px)}
+#hari-motion .reading{padding-block:var(--breathing) 80px;min-width:0}
+#hari-motion .portfolio .reading p + p{margin-top:15px}
+#hari-motion .portfolio strong{font-weight:550;color:var(--ink)}
+#hari-motion .portfolio .lead{font-size:clamp(17px,1.6cqw,19px);color:#c5d0e6;line-height:1.64;letter-spacing:-.023em}
+#hari-motion .reading section{margin-top:66px;scroll-margin-top:22px}
+#hari-motion .reading section:first-child{margin-top:0}
+#hari-motion .portfolio .kicker{font-size:clamp(22px,2.1cqw,27px);font-weight:610;line-height:1.25;color:var(--ink);letter-spacing:-.036em;margin-bottom:22px}
+#hari-motion .kicker:after{content:".";color:var(--bright)}
+#hari-motion .portfolio .date{font-size:13px;font-weight:500;color:var(--muted);letter-spacing:.01em;margin-bottom:4px}
+#hari-motion .portfolio h3,#hari-motion .portfolio .entry-title{font-size:17px;line-height:1.42;font-weight:590;color:var(--ink);letter-spacing:-.023em}
+#hari-motion .portfolio .description{font-size:15px;line-height:1.64;margin-top:8px}
+#hari-motion .portfolio .skills{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;color:var(--bright);list-style:none;font-size:12px;font-weight:550;letter-spacing:.01em}
+#hari-motion .arrow{display:inline-block;transition:transform var(--speed) ease;margin-left:4px;font-size:1em;font-family:Arial,sans-serif}
+#hari-motion :is(a,button):is(:hover,:focus-visible) .arrow{transform:translate(3px,-3px)}
+#hari-motion .portfolio .story-link{display:inline-flex;align-items:baseline;font-size:14px;font-weight:540;min-height:40px;padding-top:10px}
+#hari-motion .portfolio .reading p a,#hari-motion .portfolio .reading p button{font-weight:530;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#6775ac}
+#hari-motion .portfolio .reading p button{display:inline}
+#hari-motion .portfolio .skill-list{margin:0;display:grid;grid-template-columns: minmax(102px,30%) 1fr;gap:14px 18px;font-size:15px}
+#hari-motion .skill-list dt{font-weight:550;color:var(--ink)}
+#hari-motion .skill-list dd{margin:0}
+#hari-motion .portfolio .contact-dialog{background:#182238;color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 65px #03071266;padding:24px;width:min(400px,91%);max-width:100%;margin:auto;font:inherit}
+#hari-motion .contact-dialog::backdrop{background:#040919a1;backdrop-filter:blur(5px)}
+#hari-motion .contact-head,#hari-motion .mail-actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 18px}
+#hari-motion .contact-head h2{font-size:21px;font-weight:620}
+#hari-motion .contact-dialog .mail-address{display:block;user-select:all;overflow-wrap:anywhere;margin:16px 0 8px;color:var(--ink)}
+#hari-motion .contact-dialog .mail-actions :is(button,a),#hari-motion .contact-head button{display:inline-flex;align-items:center;min-height:44px;font-size:14px;color:var(--bright)}
+#hari-motion .portfolio .contact-dialog .copy-status{font-size:13px;color:var(--body)}
+#hari-motion .portfolio .row{display:block;width:100%;position:relative;color:var(--body);border-top:1px solid var(--line);padding:20px 0 22px}
+#hari-motion .row:before{content:"";position:absolute;inset:-1px 0 auto;height:1px;background:var(--bright);transform:scaleX(0);transform-origin:left;transition:transform .32s ease}
+#hari-motion .row:is(:focus-visible,:hover):before{transform:scaleX(1)}
+#hari-motion .portfolio .row .arrow{float:right;color:var(--bright);margin-right:5px;font-size:20px;line-height:1}
+#hari-motion .portfolio .row:is(:hover,:focus-visible) .arrow{transform:translateX(5px)}
+#hari-motion .portfolio .row:is(:focus-visible,:hover) .entry-title{color:var(--bright)}
+#hari-motion .portfolio .row .description{color:var(--body);display:block;margin-top:5px}
+#hari-motion .portfolio .row .entry-title{display:block;transition:color var(--speed)}
+#hari-motion .portfolio .row .skills{display:block}
+#hari-motion #projects .entries{container:projects / inline-size}
+#hari-motion #projects .row{display:grid;grid-template-columns:27% minmax(0,1fr);column-gap:18px;align-items:start;padding-block:25px}
+#hari-motion .project-thumb,#hari-motion .project-view{display:block;width:100%;border-radius:6px;outline:1px solid var(--line);outline-offset:0}
+#hari-motion .project-thumb{grid-row:1 / span 3;margin-top:3px;aspect-ratio:16/9;object-fit:cover;object-position:left top;transition:outline-color var(--speed),transform var(--speed)}
+#hari-motion #projects .row:is(:hover,:focus-visible) .project-thumb{outline-color:var(--bright);transform:translateY(-2px)}
+#hari-motion .portfolio .zoom-open{display:block;width:100%;margin-top:22px;cursor:zoom-in;text-align:right;color:var(--muted);font-size:13px}
+#hari-motion .project-view{height:auto;margin-bottom:8px}
+#hari-motion .portfolio .zoom-open:is(:hover,:focus-visible) .project-view{outline-color:var(--bright)}
+#hari-motion .portfolio .viewer{width:fit-content;max-width:94vw;padding:0;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:10px;margin:auto;font:inherit}
+#hari-motion .viewer::backdrop{background:#040919d4;backdrop-filter:blur(5px)}
+#hari-motion .viewer-bar{display:flex;justify-content:space-between;align-items:center;padding:0 16px;gap:20px;font-size:14px}
+#hari-motion .viewer-bar button{min-height:46px;color:var(--bright)}
+#hari-motion .viewer-pane{overflow:auto;max-height:calc(90dvh - 50px);max-width:calc(94vw - 2px);overscroll-behavior:contain}
+#hari-motion .viewer-pane img{display:block;width:auto;height:auto;max-width:none;max-height:none}
+#hari-motion .viewer.fit img{max-width:calc(94vw - 2px);max-height:calc(90dvh - 50px)}
+@container projects (max-width:465px){
+  #hari-motion #projects .row{grid-template-columns:32% minmax(0,1fr);column-gap:14px;padding-block:20px}
+  #hari-motion #projects .project-thumb{grid-row:1;margin:0;align-self:center}
+  #hari-motion #projects .entry-title{display:flex;justify-content:space-between;align-self:center;text-wrap:balance}
+  #hari-motion #projects .row .description,#hari-motion #projects .row .skills{grid-column:1 / -1;margin-top:12px}
+}
+#hari-motion .portfolio .timeline{list-style:none;margin-top:8px}
+#hari-motion .portfolio .timeline li{display:grid;grid-template-columns:clamp(96px,10cqw,135px) 1fr;gap:16px;font-size:15px;position:relative;padding:20px 0;border-top:1px solid var(--line)}
+#hari-motion .timeline time{font-size:13px;color:var(--bright);font-weight:520;padding-top:2px;text-wrap:balance}
+#hari-motion .timeline a{text-decoration:underline;text-decoration-color:#6775ac;text-underline-offset:4px}
+#hari-motion .timeline strong{display:block;margin-bottom:5px;font-size:16px}
+#hari-motion .portfolio .journey-label{margin:30px 0 15px}
+#hari-motion .portfolio .elsewhere{display:flex;gap:0 18px;flex-wrap:wrap;font-size:14px;margin-top:14px}
+#hari-motion .portfolio .end{margin-top:42px;font-size:14px}
+#hari-motion .portfolio .return{font-size:14px;color:var(--bright);min-height:44px;margin-bottom:25px}
+#hari-motion .portfolio .case-title{font-size:clamp(30px,3.3cqw,43px);line-height:1.16;letter-spacing:-.04em;color:var(--ink);font-weight:660;margin:10px 0 20px;text-wrap:balance}
+#hari-motion .portfolio .article h3{margin:32px 0 8px}
+#hari-motion .portfolio .article p{font-size:15.5px}
+#hari-motion .portfolio .article .lead{font-size:17px}
+#hari-motion .portfolio .article .process{display:grid;gap:0;list-style:none;padding-left:20px;margin-top:25px;border-left:1px solid var(--line)}
+#hari-motion .process li{position:relative;font-size:15px}
+#hari-motion .process li+li{margin-top:24px}
+#hari-motion .process li:before{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:var(--bright);left:-24px;top:9px}
+#hari-motion .process strong{display:block}
+#hari-motion .article.is-open{animation:hari-enter .31s ease-out}
+@keyframes hari-enter{from{opacity:.3;transform:translateY(8px)}to{opacity:1;transform:none}}
+#hari-motion .compact .profile{padding-block:30px}
+#hari-motion .compact .portrait{width:min(181px,calc(var(--pane,760px) * .25))}
+#hari-motion .portfolio .mobile-jump{display:none}
+#hari-motion .portfolio.short .profile{position:relative;top:0;height:auto}
+#hari-motion .compact .profile .sections{margin-block:15px}
+#hari-motion .compact .profile .sections a{height:27px}
+#hari-motion .compact .reading{padding-top:30px}
+#hari-motion .portfolio .profile{min-height:min-content}
+@container folio (max-width:700px){
+  #hari-motion .topbar{display:block;position:sticky;top:0;z-index:8;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(18px);box-shadow:inset 0 -1px var(--line)}
+  #hari-motion .viewport{scroll-padding-top:72px}
+  #hari-motion .portfolio .spread{display:block;max-width:660px;padding-inline:clamp(22px,6.3cqw,46px)}
+  #hari-motion .portfolio .profile{top:0;height:auto;position:relative;padding-block:26px 22px}
+  #hari-motion .portfolio .portrait{width:clamp(185px,51cqw,226px)}
+  #hari-motion .portfolio h1{font-size:clamp(33px,8.9cqw,45px);margin-top:22px}
+  #hari-motion .portfolio .intro{max-width:40ch;margin-top:10px}
+  #hari-motion .portfolio .contacts{margin-top:12px}
+  #hari-motion .portfolio .mobile-jump{display:inline-flex;align-items:center;min-height:44px;color:var(--bright);font-size:14px;font-weight:550}
+  #hari-motion .bar-inner{padding-inline:clamp(22px,6.3cqw,46px);max-width:660px}
+  #hari-motion .portfolio .menu-toggle{display:flex;width:100%;height:52px;align-items:center;justify-content:space-between;font-size:14px;font-weight:550}
+  #hari-motion .menu-toggle span:last-child{color:var(--bright)}
+  #hari-motion .portfolio .sections{display:none;position:absolute;inset:100% 0 auto;background:var(--paper);margin:0;max-height:calc(var(--pane) - 52px);overflow:auto;border-bottom:1px solid var(--line);padding:8px 6.3cqw 16px}
+  #hari-motion .menu-toggle[aria-expanded=true] + .sections{display:block}
+  #hari-motion .portfolio .sections a{height:44px;font-size:15px;padding:0}
+  #hari-motion .portfolio .sections [aria-current]{color:var(--bright)}
+  #hari-motion .marker,#hari-motion .sections:before{display:none}
+  #hari-motion .portfolio .reading{padding-block:0 50px}
+  #hari-motion .portfolio .reading section{margin-top:42px}
+  #hari-motion .portfolio .reading section:first-child{margin-top:0}
+  #hari-motion .portfolio .kicker{margin-bottom:16px}
+  #hari-motion .portfolio .lead{font-size:16px}
+  #hari-motion .portfolio .timeline li{grid-template-columns:1fr;gap:5px}
+  #hari-motion .portfolio .article{padding-top:20px}
+  #hari-motion .portfolio[data-detail] .profile{display:none}
+  #hari-motion .portfolio .skill-list{grid-template-columns:1fr;gap:3px}
+  #hari-motion .skill-list dd{margin-bottom:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  #hari-motion .portfolio *,#hari-motion .portfolio *:before{transition:none!important;animation:none!important}
+}
