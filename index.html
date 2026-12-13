@@ -11,6 +11,7 @@
   <meta property="og:description" content="Projects and research in software engineering and applied machine learning, from CAD tools to code editors.">
   <meta property="og:image" content="https://sakarpirah.github.io/hari-prakash.jpg">
   <link rel="icon" href="hari-prakash.jpg" type="image/jpeg">
+  <link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script src="portfolio.js" defer></script>
 </head>
@@ -120,13 +121,13 @@ SOFTWARE.
               <h2 class="kicker">Projects</h2>
               <div class="entries">
                 <button type="button" class="row" data-case="branch">
-                  <img class="project-thumb" alt="" src="branch-manager.png">
+                  <img class="project-thumb" alt="" data-src="branch-manager.png" decoding="async">
                   <span class="entry-title">Branch management system<span class="arrow">→</span></span>
                   <span class="description">A full-stack app for managing branches and employees. Admins, managers and employees each see the records and actions their role allows.</span>
                   <span class="skills">Java · Spring Boot · React · MySQL · AWS</span>
                 </button>
                 <button type="button" class="row" data-case="ide">
-                  <img class="project-thumb" alt="" src="ide-scan.jpg">
+                  <img class="project-thumb" alt="" data-src="ide-scan.jpg" decoding="async">
                   <span class="entry-title">Vulnerability detection in the IDE<span class="arrow">→</span></span>
                   <span class="description">A developer can review a flagged piece of code, see why it might be vulnerable, and read a suggested fix in the same editor.</span>
                   <span class="skills">Python · Scala · Joern · Mistral AI</span>
@@ -200,7 +201,7 @@ SOFTWARE.
             <p class="lead">A manager needs to work with one branch’s records. An administrator needs a view across branches. I built a React and Spring Boot application that handles both workflows, along with an employee view.</p>
             <a class="story-link" href="https://github.com/sakarpirah/branch_manager" target="_blank" rel="noopener">View project on GitHub<span class="arrow">↗</span></a>
             <button class="zoom-open" type="button" aria-haspopup="dialog">
-              <img class="project-view" alt="Admin dashboard comparing branch revenue and showing employee and client counts across three branches." src="branch-manager.png">
+              <img class="project-view" alt="Admin dashboard comparing branch revenue and showing employee and client counts across three branches." src="branch-manager.png" loading="lazy" width="1440" height="960">
               Enlarge dashboard ↗
             </button>
             <h3>How I built it</h3>
@@ -218,7 +219,7 @@ SOFTWARE.
             <p class="lead">A warning tells a developer where to look. I wanted the editor to also explain what might be wrong and suggest what to change.</p>
             <a class="story-link" href="https://github.com/sakarpirah/IDE-Extension-for-Security-Vulnerability-Detection-and-Mitigation" target="_blank" rel="noopener">View project on GitHub<span class="arrow">↗</span></a>
             <button class="zoom-open" type="button" aria-haspopup="dialog">
-              <img class="project-view" alt="The extension flags a memory leak, explains the issue and shows a suggested fix in the editor." src="ide-scan.jpg">
+              <img class="project-view" alt="The extension flags a memory leak, explains the issue and shows a suggested fix in the editor." src="ide-scan.jpg" loading="lazy" width="1631" height="781">
               Enlarge scan results ↗
             </button>
             <h3>How I built it</h3>

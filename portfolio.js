@@ -5,6 +5,23 @@
   const viewport = find('.viewport');
   const home = find('.home');
   const projects = [...root.querySelectorAll('[data-case]')];
+  // Fetch the screenshots shortly before the projects enter the scrollable page.
+  function loadThumbnails() {
+    for (const img of home.querySelectorAll('img[data-src]')) {
+      img.src = img.dataset.src;
+      img.removeAttribute('data-src');
+    }
+  }
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      observer.disconnect();
+      loadThumbnails();
+    }, {root:viewport, rootMargin:'180px 0px'});
+    observer.observe(find('#projects .entries'));
+  } else {
+    loadThumbnails();
+  }
   const contact = find('.contact-dialog');
   const viewer = find('.viewer');
   const pane = find('.viewer-pane');
