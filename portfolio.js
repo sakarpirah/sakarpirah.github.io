@@ -92,12 +92,14 @@
     if (!bar.contains(event.relatedTarget)) setMenu(false);
   });
   function sizeProfile() {
-    setMenu(false);
     const anchor = bar.offsetHeight ? menu : intro;
-    if (anchor.nextElementSibling !== navigation) anchor.after(navigation);
+    if (anchor.nextElementSibling !== navigation) {
+      setMenu(false);
+      anchor.after(navigation);
+    }
     site.style.setProperty('--pane', viewport.clientHeight + 'px');
-    site.classList.toggle('compact',viewport.clientHeight < 745);
-    site.classList.toggle('short',viewport.clientHeight < 625);
+    site.classList.toggle('compact',viewport.clientHeight < 620);
+    site.classList.toggle('short',viewport.clientHeight < 500);
     active = -1;
     updateSection();
   }
@@ -120,6 +122,7 @@
   }
   function navigate(section) {
     setMenu(false);
+    if (section.id === 'projects') loadThumbnails();
     if (home.hidden) showHome();
     destination = sections.indexOf(section);
     const top = section.getBoundingClientRect().top - viewport.getBoundingClientRect().top;
